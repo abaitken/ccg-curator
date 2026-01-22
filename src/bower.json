@@ -1,0 +1,20 @@
+{
+  "name": "ccg-curator",
+  "description": "",
+  "main": "index.html",
+  "authors": [
+    "Alex Boyne-Aitken"
+  ],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/abaitken/ccg-curator",
+  "private": true,
+  "ignore": [
+    "**/.*",
+    "node_modules",
+    "bower_components",
+    "test",
+    "tests"
+  ],
+  "dependencies": {
+  }
+}
